@@ -1,0 +1,53 @@
+/* Contenedor general */
+.contenedor-principal {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Bloque de foto */
+.bloque-foto {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.bloque-foto img {
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Títulos secundarios */
+h2, h3, h4, h5, h6 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0a3a80;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+/* Listas */
+ul, ol {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 24px;
+  margin-bottom: 12px;
+}
+
+/* Enlaces redes sociales */
+a {
+  color: #e53935;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Mensaje final */
+.mensaje-final {
+  margin-top: 20px;
+  font-style: italic;
+  text-align: center;
+}
